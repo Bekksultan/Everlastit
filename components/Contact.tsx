@@ -30,8 +30,8 @@ const channels = [
   {
     icon: Mail,
     label: "Email",
-    value: "hello@everlastit.com",
-    href: "mailto:hello@everlastit.com",
+    value: "info@everlastit.com",
+    href: "mailto:info@everlastit.com",
     accent: "#22d3ee",
   },
   {
